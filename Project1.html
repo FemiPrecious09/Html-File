@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project</title>
+</head>
+<body>
+    <!--<link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>-->
+    <link rel="stylesheet" href="Project1.css">
+    <p class="header">Youtube Subscribe button</p>
+    <button onclick="
+        ClickButton();
+    " class="button">Subscribe</button>
+    <p class="head">Amazon Shipping Calculator</p>
+    <p>Orders under $40 = +$10 shipping</p>
+    <p>Orders over $40 = FREE shipping</p>
+    <!--Note the use of event & event.key-->
+    <input class="cost"  placeholder="Cost Of Order" onkeydown="
+        keyboardEvent();
+    ">
+    <button onclick="
+        calculateOrder();
+    " class="calculate">Calculate</button>
+    <p class="total-cost"></p>
+    <input placeholder="Type Something" class="input" onkeyup="
+        input = document.querySelector('.input');
+        document.querySelector('.secret').innerHTML = `${input.value}`
+    ">
+    
+<script>
+    function keyboardEvent(){
+        console.log(event.key) 
+        if(event.key === 'Enter'){
+            calculateOrder();
+        }
+    }
+    input = document.querySelector('.cost');
+    function calculateOrder(){
+        Total = '';
+        if(input.value > 0 && input.value < 40){
+            Total= Number(input.value);
+            Total= ((Total*100)+1000);
+            document.querySelector('.total-cost').innerHTML =`$${Total/100}` 
+        }else if(input.value < 1){
+             error = document.querySelector('.total-cost')
+             error.innerHTML = 'Error: Cost should not be below $0'
+             error.classList.add('error')
+        }else{
+            Total = input.value
+            document.querySelector('.total-cost').innerHTML =`$${Total/100}` 
+        }   
+    }
+    function ClickButton(){
+        buttonElement = document.querySelector('.button')
+        if(buttonElement.innerText === 'Subscribe'){
+        buttonElement.innerHTML = `Subscribed <i class='bx bxs-bell-ring bx-tada bx-rotate-180'></i>`
+        buttonElement.classList.add('subscribed') 
+        }else{
+        buttonElement.innerHTML = 'Subscribe'
+        buttonElement.classList.remove('subscribed') 
+        }
+    }
+    
+</script>
+</body>
+</html>

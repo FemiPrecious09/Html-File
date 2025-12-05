@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object2</title>
+</head>
+<body>
+    <script>
+        /*Auto Boxing*/
+        console.log('hello'.length);
+        console.log('hello'.toUpperCase);
+
+        
+      /*  const object1 = {
+            message : 'Well done',
+            price : 500,
+            method(){
+                console.log('Well done')
+            } 
+        }
+        
+        const {message,price} = object1
+        console.log(message)
+        console.log(price);
+        object1.method()*/
+        const product = {
+            name : 'Basketball',
+            price: 2095,
+            'delivery-time' : '3 days'
+        }
+        product.price = 2595;
+        console.log(product);
+        function comparePrice(product1,product2){
+            if (product1.price > product2.price){
+                return product1.price
+            }
+            if (product2.price > product1.price){
+                return product2.price
+            }
+        }
+        const product1 = {
+            name: 'Football',
+            price: 3500
+        }
+        const product2 = {
+            name: 'Handball',
+            price: 3000
+        }
+
+
+    </script>
+</body>
+</html>

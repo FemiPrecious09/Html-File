@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object</title>
+</head>
+<body>
+    <script>
+        /*An Object makes you to group two or more property*/
+         /*Nested object*/
+        const product = {
+            name : 'socks',
+            price : 1090,
+            'delivery-time': '1 day',
+            rating:{
+                stars : 4.5,
+                count : 87
+            },
+            fun: function(){
+                console.log('function inside object')
+            }
+        };
+        product.fun();
+        console.log(product);
+        /*Assessing the value of an object through btacket notation*/
+        console.log(product['name']);
+        /*bracket notation is used when dot notation do not work*/
+        console.log(product['delivery-time']);
+       /*Changing the value of an object*/
+       product.name = 'Silk Socks'
+       console.log(product)
+       /*Adding a property to an object*/
+       product.newProperty = true;
+       console.log(product);
+       /* Deleting a property from an object*/
+       delete product.name;
+       console.log(product);
+       /* To know if our property is an object*/console.log(typeof product);
+
+        console.log(JSON.stringify(product));
+
+        const convertString = JSON.stringify(product);
+        converted = JSON.parse(convertString);
+        console.log(converted);
+
+        delete product.newProperty
+        console.log(product)
+
+        product.Time = '1 hour'
+        console.log(product)
+    </script>
+</body>
+</html>

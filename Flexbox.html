@@ -1,0 +1,93 @@
+<!Doctype html>
+<html>
+<head>
+  <title>
+    Flex Practice
+  </title>
+<style>
+/*We are using inline css so we don't need this*/
+</style>  
+</head>
+<body style="padding-bottom: 1000px;">
+  <div style="
+    display: flex;
+    flex-direction: row;
+    ">
+    <div style="background-color: aqua;">Div 1 <p>Text</p></div>
+    <div style="background-color: brown;">Div 2</div>
+ </div>
+
+ <div style="
+    display: flex;
+    flex-direction: row;
+    margin-top: 20px;
+    ">
+    <div style="background-color: aqua;width: 100px;">Div 1 <p>Text</p></div>
+    <!--For the div below to take all the whole space, we use flex: a value;-->
+    <div style="background-color: brown; flex: 1;">Div 2</div>
+ </div>
+
+ <div style="
+    display: flex;
+    flex-direction: row;
+    margin-top: 20px;
+    ">
+    <div style="background-color: aqua;width: 100px;">Div 1 <p>Text</p></div>
+    <!--For the div below to take all the whole space, we use flex: a value;-->
+    <div style="background-color: brown; flex: 1;">Div 2</div>
+    <div style="background-color:burlywood; flex: 2;">Div 2</div>
+ </div>
+
+ <div style="
+    display: flex;
+    flex-direction: row;
+    margin-top: 20px;
+    height: 70px;
+    border-width: 1px;
+    border-style: solid;
+    border-color: yellowgreen;
+    justify-content: center;
+    ">
+    <div style="background-color: aqua; width: 100px;">Div 1 <p>Text</p></div>
+    <!--For the div below to take all the whole space, we use flex: a value;-->
+    <div style="background-color: brown; width:100px">Div 2</div>
+    <!--Justify Content determines how the content is positioned horizontally-->
+    <div style="background-color:burlywood; width: 100px;">Div 2</div>
+ </div>
+ <div style="
+    display: flex;
+    flex-direction: row;
+    margin-top: 20px;
+    height: 70px;
+    border-width: 1px;
+    border-style: solid;
+    border-color: yellowgreen;
+    justify-content: space-between;
+    ">
+    <div style="background-color: aqua; width: 100px;">Div 1 <p>Text</p></div>
+    <!--For the div below to take all the whole space, we use flex: a value;-->
+    <div style="background-color: brown; width:100px">Div 2</div>
+    <!--Justify Content determines how the content is positioned horizontally-->
+    <div style="background-color:burlywood; width: 100px;">Div 2</div>
+ </div>
+
+ <div style="
+ display: flex;
+ flex-direction: row;
+ margin-top: 20px;
+ height: 70px;
+ border-width: 1px;
+ border-style: solid;
+ border-color: yellowgreen;
+ justify-content: space-between;
+ align-items: center;
+ ">
+ <div style="background-color: aqua; width: 100px;">Div 1</div>
+ <!--For the div below to take all the whole space, we use flex: a value;-->
+ <div style="background-color: brown; width:100px">Div 2</div>
+ <!--Justify Content determines how the content is positioned horizontally-->
+ <!--Align Items determines how the content is positioned vertically-->
+ <div style="background-color:burlywood; width: 100px;">Div 2</div>
+</div>
+</body>   
+</html>

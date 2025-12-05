@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart2</title>
+</head>
+<body>
+    <button onfocus="
+        Quantity();   
+    ">Show Quantity</button>
+     <button onclick="
+        cartQuantity+= 1;
+        Quantity();   
+    ">Add</button>
+     
+    <!--<select name="CartNumber" >
+        <option onfocus="
+            cartQuantity+=1;
+            Quantity();
+        ">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+    </select>
+-->
+    <button onclick="
+        cartQuantity = 0;
+        Quantity();   
+    ">Reset Quantity</button>
+    <p class="show-quantity"></p>
+    <script>
+        let cartQuantity = 0;
+    function Quantity(){
+        if(cartQuantity > 10){
+            alert('Quantity Limit Reached');
+        }        
+        document.querySelector('.show-quantity').innerText = `Quantity: ${cartQuantity}` 
+    }
+    </script>
+</body>
+</html>

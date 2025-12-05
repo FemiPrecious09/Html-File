@@ -1,0 +1,37 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    display: inline-block;
+    color: black;
+    
+}
+.head{
+    font-size: large;
+    font-weight: 550;
+}
+.button{
+   border-radius: 10px; 
+   padding: 3px;
+   width: 40%;
+
+   background: black;
+   color: white;
+}
+
+.subscribed{
+    color: black;
+    background-color:rgba(223, 228, 228, 0.921) ;
+}
+input{
+    border-radius: 5px;
+    height: 18px;
+}
+.calculate{
+    color: aliceblue;
+    background-color: rgb(46, 213, 21);
+    border-radius: 8px;
+    border: none;
+    height: 25px;
+}
+.error{
+    color: red;
+}

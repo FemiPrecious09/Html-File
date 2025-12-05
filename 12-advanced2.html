@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced 2</title>
+</head>
+<body>
+<script>
+    //SETTIMEOUT
+
+    //SetTimeOut means you want to use the code in the future
+    //setTimeOut takes two parameter. The first one is the code you want to run in the future while the second is how long it will take before running the function
+    setTimeout(function(){
+        console.log('timeout');
+        console.log('Welcome')
+        // 3000 is three thousand milisecond
+    }, 3000);
+    // For setTimeOut the computer will not wait until the time taken for the setTimeOut to run it will just go to the next line instead and the setTimeOut code will be executed last
+
+    // Since the code does not run accordingly/ line by line therefore it is Asynchronous
+
+    console.log('Welldone')
+
+    //SETINTERVAL
+    setInterval(function(){
+        console.log('interval')
+    }, 4000 )
+    console.log('next line 2')
+</script>
+</body>
+</html>

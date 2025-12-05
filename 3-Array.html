@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercises</title>
+</head>
+<body>
+    <p class="secret"></p>
+<script>
+    const nums = [10,20,30];
+    nums[nums.length-1] = 90;
+    console.log(nums)
+
+    function getLastValue(array){
+        lastIndex = ((array.length) - 1);
+        const lastValue=array[lastIndex];
+        console.log(lastValue)
+    }
+    getLastValue([1,20,4,5,6]);
+
+    function arraySwap(array){
+            
+    }
+    const [firstValue,secondValue]=[1,2,3];
+   
+    function findIndex(array,word){
+        for(i=0; i<(array.length-1); i++){
+            if(array[i] === word){
+                console.log(2)
+                break;
+            }
+            else if(!(array[i] === 'search')){
+                console.log(-1)
+                break;
+            }
+        }
+    }
+
+    findIndex(['blue','yellow'],'red');
+
+    function removeEgg(foods){
+        result=[];
+        let eggsRemoved = 0;
+        for(i=0; i<(foods.length); i++){
+            if(foods[i] === 'egg' && eggsRemoved<2){
+                eggsRemoved++;
+                continue;
+            }
+            
+            else{
+                result.push( foods[i])
+            }
+        }
+        console.log(result)
+    }
+
+    removeEgg(['egg','ham','apple','egg','pawpaw','egg']);
+    function reverseEgg(foods){
+        result=[];
+        reversedFood = foods.reverse();
+        let eggsRemoved = 0;
+        for(i=0; i<(reversedFood.length); i++){
+            if(reversedFood[i] === 'egg' && eggsRemoved<2){
+                eggsRemoved++;
+                continue;
+            }
+            
+            else{
+                result.push( reversedFood[i])
+                result.reverse();
+            }
+        }
+        console.log(result)
+    }
+    reverseEgg(['egg','ham','apple','egg','pawpaw','egg']);
+
+
+</script>
+</body>
+</html>

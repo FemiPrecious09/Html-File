@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Functions</title>
+</head>
+<body>
+    <script>
+        function greet(name){
+            if (!name){
+                console.log("Hi there");
+            }else{
+                console.log(`Hello ${name}`);
+            }
+        }
+        greet('femi');
+        function convertToFahrenheit(celsius){
+            fahrenheit = ((celsius*9/5) + 32);
+            return fahrenheit       
+        }
+        function convertToCelsius(fahrenheit){
+            Celsius = (fahrenheit-32) * 5/9;  
+            return Celsius
+        }
+
+        
+        
+        function convertTemperature(degrees,unit){
+            result = " ";
+            if (unit === 'F'){
+                result = convertToCelsius(degrees);
+                console.log(`${degrees}F is equivalent to ${result}C`)
+            }else if(unit === 'C'){
+                result = convertToFahrenheit(degrees);
+                console.log(`${degrees}C is equivalent to ${result}F`)
+            }           
+        }
+
+        convertTemperature(32,'F');
+        convertTemperature(0,'C');
+        
+        
+    </script>
+</body>
+</html>

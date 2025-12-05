@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advaced3</title>
+</head>
+<body>
+    <button onclick="
+        LoadingElement();
+        setTimeout(function(){
+        ButtonElement = document.querySelector('.button')
+        if(ButtonElement.innerText === 'Loading...'){
+            ButtonElement.innerHTML ='Finished!'
+        }else if(ButtonElement.innerText === 'Finished!'){
+            ButtonElement.innerHTML ='Start'
+        }
+    },1000)
+    " class="button">Start</button>
+    <button onclick="
+        addToCart()
+    " class="cart">Add to cart</button>
+    <p class="add-cart"></p>
+    <button onclick="
+        messages++;
+        displayNotification();
+    ">Add</button>
+    <button onclick="
+        if(messages>0){
+            messages--;
+            if(messages === 0){
+            stopNotification();
+        }
+    }
+    ">Remove</button>
+<script>
+    //Exercise 12i
+    let messages = 2;
+    let IntervalId;
+
+    let isDisplayingNotification;
+    displayNotification();
+
+    function displayNotification(){
+        if(isDisplayingNotification){
+            return;
+            console.log(isDisplayingNotification);
+        }
+    } 
+
+    isDisplayingNotification = true;
+    IntervalId = setInterval(function(){
+        if(document.title ==='Advanced3'){
+            document.title = `(${messages}) New messages`
+        }else{
+            document.title = 'Advanced3'
+        }
+    },1000)
+
+    function stopNotification(){
+        isDisplayingNotification = false;
+
+        clearInterval(IntervalId);
+        document.title ='Advanced3'
+    }
+
+
+
+
+
+    // To loop through an array we can also use forEach
+    // forEach does not use  continue or break
+    //However, instead of continue, we can use return but we can't use break in forEach 
+    // If we need to use break then we use for Loop.
+
+    /* [
+        'make dinner',
+        'wash plate',
+        'Cook Beans'
+    ].forEach((value)=>{
+        if(value === 'wash plate'){
+            return;
+        }
+        console.log(value)
+    })
+    
+
+    ArrayObject = [
+        'Go to school',
+        'Be at home',
+        'Go to class'
+    ].forEach(function(Array){
+        console.log(Array);
+    }) */
+    // For Each is the easiest and the efficient way to loop through an array
+    //Exercise 12a
+    add= function(){
+       console.log (2 + 3); 
+    }
+    function runTwice(fun){
+        fun();
+        fun();
+    }
+    runTwice(function(){
+        console.log('12b')
+    }); 
+    runTwice(add);
+    //Exercise 12c
+function changeElement(){
+    ButtonElement = document.querySelector('.button')
+    if(ButtonElement.innerText === 'Start'){
+        ButtonElement.innerHTML ='Finished!'
+    }else if(ButtonElement.innerText === 'Finished!'){
+        ButtonElement.innerHTML ='Start'
+    }
+} 
+function LoadingElement(){
+    ButtonElement = document.querySelector('.button')
+    if(ButtonElement.innerText === 'Start'){
+        ButtonElement.innerHTML ='Loading...'
+    }
+}
+function addToCart(){
+    Cart = document.querySelector('.add-cart');
+    Cart.innerHTML = 'Added';
+    /* clearTimeout(timeoutId); */
+    timeoutId= setTimeout(function(){
+       Cart.innerHTML = '';
+    },2000)
+}
+
+</script>
+</body>
+</html>

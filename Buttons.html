@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Button</title>
+</head>
+<body>
+  <style>
+    .subscribe{
+      background-color: rgb(200, 23, 23);
+      /*rgb is the combination of red blue and green the highest value is 255*/
+      border: none;
+      color: white;
+      /*Margin create spaces*/
+      margin-right: 10px;
+      padding: 10px;
+      border-radius: 2px;
+      cursor: pointer;
+      /*Transiton is how long you want that thing to take.Transition makes an element to change smoothly.Transition takes two property : what property you want to change and how long do you want to change it*/
+      transition: opacity 1s;
+      transition: back;
+    }
+    /*hover is when your cursor touches your html element(button) while active is when you click it*/
+    .subscribe:hover{
+      opacity: 0.5;
+    }
+    .subscribe:active{
+      background-color: black;
+      
+    }
+    /*The highest Opacity is 1 and l0west is 0*/
+    .join{
+      color: rgb(38, 122, 195);border-width: 1px;
+      border-style: solid;
+      /*padding is the space inside an element*/
+      padding-left: 16px;
+      padding-top: 9px;
+      padding-bottom: 10px;
+      padding-right: 16px;
+      border-color: rgb(40,  128, 205);
+      /*Vertical align  makes the button to align at a particular pint e.g :the top*/
+      vertical-align: top;
+      border-radius: 2px;
+      background-color: white;
+      cursor: pointer;
+      transition:  background-color 0.15,
+      color 0.15;
+    }
+    .join:hover{
+      background-color: rgb(38, 122, 195);
+      color: white;
+    }
+    .tweet{
+      border: none;
+      border-radius: 250px;
+      margin-left: 10px;
+      padding: 10px;
+      color: white;
+      background-color: rgb(24, 135, 209);
+      width: 70px;
+      vertical-align: top;
+      /*BOX SHADOW
+      1st: horizontal position
+      2nd: Vertical position
+      3rd: How blury it should be
+      4th : color
+      box-shadow: 10px 10px 10px red;*/
+    }
+    .tweet:hover{
+      /*a in rgba means the opacity*/
+      box-shadow: 5px 5px 10px rgba(0,0,0,0.15);
+    }
+  </style>
+  <button class="subscribe">
+    SUBSCRIBE
+  </button>
+  <button class="join">
+    JOIN
+  </button>
+  <button class="tweet">
+    Tweet
+  </button>
+</body>
+</html>

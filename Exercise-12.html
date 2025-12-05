@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=
+    , initial-scale=1.0">
+    <title>Exercise-12</title>
+</head>
+<body>
+<script>
+    multiply =(a,b)=> a*b;
+    console.log(multiply(2,4));
+    function countPositive(nums){
+        Numbers = 0;
+        nums.forEach((value,index)=>{
+            if(value > 0){
+                Numbers++;
+            }           
+        })
+        console.log(`${Numbers} Numbers are greater than 0 in the Array`)
+    }
+    countPositive([1,2,-6,-8])
+
+    function addNums(array,num){
+       console.log( array.map((value => value+num
+       )))
+    }
+    addNums([2,3,4,1],2)
+
+    function removeEgg(foods){
+       let eggsRemoved = 0;
+       Remove = foods.filter((value)=>{
+            if(value === 'eggs'  && eggsRemoved<2){
+                eggsRemoved++;
+                return false;
+            }else{
+                return true;
+            }
+        })
+        console.log(Remove)
+    }
+
+    removeEgg(['eggs','sandwitch','eggs','ham','burger','eggs']);
+</script>
+</body>
+</html>

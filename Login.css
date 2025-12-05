@@ -1,0 +1,169 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+.container{
+    display: flex;
+    height: 100vh;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    column-gap: 30px;
+    background: linear-gradient(120deg, rgba(5, 189, 246, 0.985) ,rgba(94, 56, 182, 0.962) );
+}
+.form{
+    position: absolute;
+    max-width: 430px;
+    width: 100%;
+    padding: 30px;
+    border-radius: 6px;
+    background: white;
+}
+
+header{
+    font-size: 20px;
+    font-weight: 600;
+    color: black;
+    text-align: center;
+}
+form{
+    margin-top: 30px;
+}
+.form .field{
+    position: relative;
+    height: 50px;
+    width: 100%;
+    margin-top: 20px;
+    border-radius: 6px;
+}
+.field input,
+.field button{
+    height: 100%;
+    width: 100%;  
+    border: none;  
+    font-size: 16px;
+    font-weight: 400;
+    border-radius: 6px;
+}
+.field input{
+    outline: none;
+    padding: 0 15px;
+    border: 1px solid rgb(184, 175, 175);
+}
+.field.success input{
+    border-radius: red;
+}
+.field.error input{
+    border-radius: red;
+}
+.field.error{
+    color: red;
+    font-size: 9px;
+    height: 13px;
+}
+.field input:focus{
+    border-bottom-width: 2px;
+}
+.form-link{
+    text-align: center;
+    margin-top: 10px;
+}
+
+.form-link span,
+.form-link a{
+    font-size: 14px;
+    font-weight: 400;
+}
+.form a{
+    color: rgb(40, 40, 240);
+    text-decoration: none;
+}
+.form-content a:hover{
+    text-decoration: underline;
+}
+.eye-icon{
+    font-size: 18px;
+    color: rgb(214, 208, 208);
+    position: absolute;
+    top: 50%;
+    right: 10px;
+    transform: translateY(-50%);
+    cursor: pointer;
+    padding: 5px;
+}
+.field button{
+    background-color: rgb(85, 171, 202);
+    color: white;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+.line{
+    height: 1px;
+    width: 100%;
+    position: relative;
+    margin: 36px 0;
+    background-color: rgb(202, 198, 198);
+}
+.line::before{
+    content: 'or';
+    position:absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    background-color: white;
+    color: black;
+    padding: 0 15px;
+}
+.media-options a{
+    display: flex;  
+    align-items: center;
+    justify-content: center;
+}
+a.facebook{
+    color: #fff;
+    background-color: #4267b2;
+}
+a.facebook .facebook-icon{
+    height: 28px;
+    width: 28px;
+    background-color: #fff;
+    color: #135ae7ea;
+    font-size: 20px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.facebook-icon,
+img.goggle-img{
+    position: absolute;
+    top: 50%;
+    left: 15px;
+    transform: translateY(-50%);
+}
+
+img.goggle-img{
+    height: 20px;
+    width: 20px;
+    object-fit: cover;
+
+}
+a.goggle{
+    border: 1px solid #CACACA;
+}
+a.goggle span{
+    font-weight: 500;
+    opacity: 0.6;
+    color: #232836;
+}
+
+@media screen and  (max-width: 400px) {
+    .form{
+        padding: 15px 10px;
+    }
+    
+}

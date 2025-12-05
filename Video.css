@@ -1,0 +1,100 @@
+ 
+.img{
+  width: 100%; 
+  vertical-align: top;
+}
+.stats,
+.author{
+  color: rgb(95,95,95);
+  font-size: 12px;
+}
+.author{
+  margin-bottom: 4px;
+}
+.title{
+  margin-top: 0;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  margin-bottom: 10px;
+}
+.preview{
+ /*display: inline-block;
+  width: 300px;
+  vertical-align: top;
+  margin-right: 15px;*/
+}
+.duration-position{
+  position: relative; 
+  margin-bottom: 8px;
+}
+.channel-pic{
+  /*Since we use the grid css we don't need the display block and inline-block
+  display: inline-block;
+  width: 50px;
+  vertical-align: top;
+  */
+  border-radius: 250px;
+  width: 36;
+}
+.pic1{
+  border-radius: 250px;
+  width: 100%;
+}
+.video-info{
+  /*Inline-block has alignment issue so we use grid instead*/
+  /*Since we use the grid css we don't need the display block and inline-block
+  display: inline-block;
+  width: 200px;
+  */ 
+}
+.img{
+  margin-bottom: 12px;
+}
+.image-grid{
+  display: grid;
+  grid-template-columns: 50px 1fr;
+}
+.video-grid{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  column-gap: 20px;
+  row-gap : 40px;
+}
+@media(max-width: 750px){
+  .video-grid{
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media(min-width: 751px) and (max-width:999px){
+  .video-grid{
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+@media(min-width: 1000px){
+  .video-grid{
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+}
+a{
+  cursor: pointer;
+}
+.duration{
+  color: white;
+  background-color: black;
+  position: absolute;
+  bottom: 18px;
+  right: 10px; 
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  /*1st:Vertical padding(top and bottom)
+  2nd:Horizontal padding(left and right)
+  However when we have 4 value in a padding,
+  1st:top;
+  2nd:right;
+  3rd:bottom;
+  4th:left;*/
+  padding: 4px;
+  border-radius: 2px;
+}

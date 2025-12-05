@@ -1,0 +1,44 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100%;
+    background: linear-gradient(120deg, rgb(13, 105, 211), rgb(204, 42, 204));
+}
+.form{
+    position: absolute;
+    padding: 30px;
+    background-color: white;
+    border-radius: 6px;
+    width: 100%;
+    max-width: 430px;
+}
+header{
+    color: black;
+    text-align: center;
+    font-size: 30px;
+    font-weight: 600;
+}
+.field {
+    width: 100%;
+    height: 50px;
+    margin-top: 20px;
+    position: relative;
+    border-radius: 6px;   
+}
+
+.field input,
+.field button{
+    width: 100%;
+    height: 50px;
+}
+
+

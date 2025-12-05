@@ -1,0 +1,56 @@
+<!Doctype html>
+<html>
+<head>
+  <title>
+    Grid Html
+  </title>
+<style>
+  .grid-checkout{
+    display: grid;
+    grid-template-columns: 100px 100px;
+  }
+  .grid-checkout2{
+    margin-top: 15px;
+    display: grid;
+    grid-template-columns: 100px 100px 200px;
+  }
+  .grid-checkout3{
+    display: grid;
+    grid-template-columns: 100px 1fr;
+    /*fr means free space. That is to take the remaining space on the line*/
+    margin-top: 15px;
+  }
+  .grid-checkout4{
+    display: grid;
+    grid-template-columns:1fr 1fr 1fr;
+    /*fr means free space. That is to take the remaining space on the line*/
+    margin-top: 15px;
+    column-gap: 20px;
+    row-gap: 40px;
+  }
+</style>
+</head>
+<body style="padding-bottom: 1000px;">
+  <div class="grid-checkout">
+    <div style="background-color: aqua;">Div 1</div>
+    <div style="background-color: brown;">Div 2 <p>TEXT</p></div>
+  </div>
+  <div class="grid-checkout2">
+    <div style="background-color: aqua;">Div 1</div>
+    <div style="background-color: brown;">Div 2 <p>TEXT</p></div>
+    <div style="background-color: burlywood;">Table</div>
+  </div> 
+  <div class="grid-checkout3">
+    <div style="background-color: aqua;">Div 1</div>
+    <div style="background-color: brown;">Div 2 <p>TEXT</p></div>
+  </div>
+  <div class="grid-checkout4">
+    <div style="background-color: aqua; height: 200px;">Div 1</div>
+    <div style="background-color: brown; height: 200px;">Div 2 <p>TEXT</p></div>
+    <div style="background-color: burlywood; height: 200px;">Table</div>
+    <div style="background-color: brown; height: 200px;">Div 2 <p>TEXT</p></div>
+    <div style="background-color: burlywood; height: 200px;">Table</div>
+    <div style="background-color: aqua; height: 200px;">Div 1</div>
+  </div> 
+</body>
+</html>

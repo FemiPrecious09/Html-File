@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify2</title>
+</head>
+<body>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="Spotify2.css" class="rel">
+    <section class="container">
+    <div class="Next-page">
+         <form action="#" class="content">
+            <div class="title">
+                <header>
+                    <i class='bx bxl-spotify bx-tada' ></i>
+                     <br>
+                 <span> Sign up to <br> start listening</span>
+                </header>
+             </div>
+            <div class="input">
+                 <label for="Password">Password</label>
+                      <br>
+                <input type="password"  class="password" placeholder="Enter your Password" required>
+                   
+                <label for="Confirm Password">Confirm Password</label>
+                     <br>
+                <input type="password" class="password" placeholder="Confirm Password" required>
+                <i class='bx bx-hide eye-icon'></i>
+            </div>
+            <div class="button">
+                    <button type="submit" class="finish-link">Finish</button>
+            </div>
+        </form>
+    </div>
+</section>
+<script>
+const container = document.querySelector(".container");
+const pwShowHide = document.querySelectorAll(".eye-icon");
+const Password = document.querySelectorAll(".password");
+
+      pwShowHide.forEach(eyeIcon =>{
+        eyeIcon.addEventListener("click", ()=>{
+            Password(password =>{
+                if (password.type === "password"){
+                    password.type = "text";
+                    pwShowHide.forEach(icon =>{
+                        icon.classList.replace("bx-hide","bx-show");
+                    })
+                }else{
+                    password.type = "password";
+                    pwShowHide.forEach(icon =>{
+                        icon.classList.replace("bx-show","bx-hide");
+                    })
+                }
+            })
+        })
+      })
+</script>
+</body>
+</html>

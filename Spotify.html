@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify</title>
+</head>
+<body>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="Spotify.css" class="rel">
+    <section class="container">
+        <div class="Sign-up">
+            <form action="Spotify2.html" class="content" id="form">
+                <div class="title">
+                   <header>
+                    <i class='bx bxl-spotify bx-tada bx-flip-horizontal' ></i>
+                        <br>
+                   <span> Sign up to <br> start listening</span>
+                </header>
+                </div>
+                <div class="input-control">
+                    <label for="Email">Email address</label>
+                         <br>
+                    <input type="Email" placeholder="Enter your Email" id="email">
+                    <div class="error"></div>
+                </div>
+                <div class="link">
+                    <a href="#">Use phone number instead</a>
+                </div>
+                <div class="button">
+                    <button class="Next-link" type="submit">Next</button>
+                </div>
+            </form>
+            <div class="line"></div>
+            <div class="media-options">
+                <a href="#" class="field-Goggle">
+                    <i class='bx bxl-google'></i>
+                    <span>Sign up with Google</span>
+                </a>  
+            </div>
+            <div class="media-options">
+                <a href="#" class="field-Facebook">
+                    <i class='bx bxl-facebook-circle'></i>
+                    <span>Sign up with Facebook</span>
+                </a>
+            </div>
+            <div class="media-options">
+                <a href="#" class="field-Apple">
+                    <i class='bx bxl-apple'></i>
+                    <span>Sign up with Apple</span>
+                </a>
+            </div>
+            <div class="line2"></div>
+            <div class="link2">
+                <span>Already have an account?<a href="#" class="login-link">Log in here</a></span>
+            </div>
+        </div>
+    
+    </section>
+<script>
+    const email = document.getElementById("email");
+    const form = document.getElementById("form");
+
+    form.addEventListener("submit", e=>{
+        e.preventDefault();
+
+        validateInput();
+    })
+    const setError= (element,message)=>{
+        const inputControl = element.parentElement;
+        const errorDisplay = inputControl.querySelector(".error");
+
+        errorDisplay.innerText = message;
+        inputControl.classList.add("error");
+        inputControl.classList.remove("success");
+
+    }
+    const setSuccess= (element)=>{
+        const inputControl = element.parentElement;
+        const errorDisplay = inputControl.querySelector(".error");
+
+        errorDisplay.innerText = " ";
+        inputControl.classList.add("success");
+        inputControl.classList.remove("error");
+    }
+    const isValidEmail= email =>{
+        const re = /^(([^<>()[\]\\.,;:\s@"]+(\.[^<>()[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/;
+        return re.test(String(email).toLowerCase());
+    }
+    const validateInput=()=>{
+        const emailValue = email.value.trim();
+        
+        if(emailValue === ""){
+            setError(email, "Email is Required");
+        }else if (!isValidEmail(emailValue)){
+            setError(email, "Enter a valid Email");
+        }else{
+            setSuccess(email);
+            window.location.href='spotify2.html';
+        }
+       
+    }
+</script>
+</body>
+</html>

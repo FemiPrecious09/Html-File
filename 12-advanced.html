@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Function</title>
+</head>
+<body>
+    <script>
+        function greeting(){
+            console.log('hello');
+        }
+        greeting();
+
+        const function1= function greeters(){
+            console.log('hello2');
+        };
+       function1();
+
+       //Anonymous Function
+       const function2= function(){
+            console.log('hello3');
+        };
+       function2();
+
+       const object1 = {
+        //method 
+        fun(){
+            console.log('hello4')
+        }
+       }
+       object1.fun();
+       //Functions are value
+       // Passing a function ninto another function
+       function run(param){
+        param();
+       }
+       run(function(){
+        // This type of function is called a callBack
+        console.log('hello5')
+       })
+    </script>
+</body>
+</html>

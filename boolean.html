@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boolean</title>
+</head>
+<body>
+    <script>
+        /*
+        console.log(typeof true);
+        
+        if(true){
+            console.log('Well done')
+        }else{
+            console.log('You are doomed');
+        }
+        const age = 13;
+        if (age >= 18){
+            console.log('You are eligible to drive')
+        }else if(age <= 17){
+            console.log('Almost ready to drive');
+        }
+        else{
+            console.log('You can not drive ')
+        }
+        */
+       checkOut = 1;
+       if (checkOut){
+        console.log('You are on the right path')
+       }else{
+        console.log('Hmmmmmm')
+       }
+
+       const checkout = true ? 'You are good to go' : 'Try again';
+       console.log(checkout)
+
+        const solution = undefined ? 'You are good to go' : 'Try again later'
+        console.log(solution);
+        const answer = null ? 'Well done' : " Welcome back";
+        console.log(answer);
+ //if true it print the second 
+         const message = 8 && 'How far nah';
+         console.log(message);  
+//if true it print the first       
+        const currency = 'false' || 'USD';
+        console.log(currency);
+/*
+        const hour = 10 ;
+        const name = 'Femi';
+        if (hour>=6 && hour<12){
+            console.log(`Good morning ${name}`);
+        }else if(hour>=13 && hour<17){
+            console.log(`Good afternoon ${name}`);
+        }else{
+            console.log(`Good night ${name}`);
+        }
+        const isHoliday = true;
+        const age = 30;
+        if((age<=6 || age>=65) && (!isHoliday)){
+            console.log('Dicount is allowed');
+        }else{
+            console.log('No discousnt');
+        }
+
+
+        let computerMove = '';
+        let randomNumber = Math.random();
+        if(randomNumber > 0.5){
+            computerMove = 'Head';
+        }else{
+            computerMove = 'Tail';
+        }
+        console.log(computerMove);
+
+        let guess = "Head";
+        let result = '';
+        if(computerMove === guess){
+            result = 'You win';
+        }else{
+            result = 'You lose';
+        }
+        console.log(result);
+*/
+    </script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New</title>
+</head>
+<body>
+    <input placeholder="Name" class="input" onkeydown="
+        keyboardEvent();  
+    ">
+    <button onclick="
+       submitInput();
+    ">Submit</button>
+    <p class="submit"></p>
+<script>
+    function submitInput(){
+        input = document.querySelector('.input');
+        document.querySelector('.submit').innerHTML = `Good Day ${input.value}`
+    }   
+    function keyboardEvent(){
+        if(event.key === 'Enter'){
+            submitInput();
+        }
+    }
+</script>    
+</body>
+</html>
